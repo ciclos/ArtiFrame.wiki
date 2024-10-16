@@ -8,7 +8,7 @@
      <p>Contenido del articulo</p>
       <img src="../img/img.png" alt="">
 </article>
-```html
+```
 **img_derecha** = sirve para colocar la imagen a la derecha y el contenido y el titulo a la izquierda
 
 <article class="**img__derecha**">
