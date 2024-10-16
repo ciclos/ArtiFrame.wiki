@@ -3,10 +3,10 @@
 **img_izquierda** = sirve para colocar la imagen a la izquierda y el contenido y el titulo a la derecha
 
 \<article class="**img__izquierda**">
-\      <header>Titulo Articulo</header>
-\      <p>Contenido del articulo</p>
-\      <img src="../img/img.png" alt="">
-\</article>
+\\      <header>Titulo Articulo</header>
+\\      <p>Contenido del articulo</p>
+\\      <img src="../img/img.png" alt="">
+\\</article>
 
 **img_derecha** = sirve para colocar la imagen a la derecha y el contenido y el titulo a la izquierda
 
