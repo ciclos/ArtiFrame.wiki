@@ -1,8 +1,8 @@
 # Clases principales para mover las imagenes:
 ## Tenemos un articulo (cabecera, cuerpo, imagen), lo cual mediante las clases del articulo podemos mover la imagen a la derecha o a la izquierda
 **img_izquierda** = sirve para colocar la imagen a la izquierda y el contenido y el titulo a la derecha
-`<h1>f<h1>`
-<article class="**img__izquierda**">
+
+\<article class="**img__izquierda**">
       <header>Titulo Articulo</header>
       <p>Contenido del articulo</p>
       <img src="../img/img.png" alt="">
