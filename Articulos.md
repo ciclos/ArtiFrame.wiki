@@ -3,7 +3,7 @@
 **img_izquierda** = sirve para colocar la imagen a la izquierda y el contenido y el titulo a la derecha
 
 ```html
-<article class="**img__izquierda**">
+<article class="img__izquierda">
      <header>Titulo Articulo</header>
      <p>Contenido del articulo</p>
       <img src="../img/img.png" alt="">
@@ -11,7 +11,7 @@
 ```
 **img_derecha** = sirve para colocar la imagen a la derecha y el contenido y el titulo a la izquierda
 ```html
-<article class="**img__derecha**">
+<article class="img__derecha">
     <header>Titulo Articulo</header>
      <p>Contenido del articulo</p>
       <img src="../img/img.png" alt="">
@@ -20,8 +20,8 @@
 # Clases principales para mover el texto del contenido (centrado, derecha, izquierda)
  ```html
  <article class="img__izquierda">
-          <header class="**centrado**">Titulo Articulo</header>
-         <p class="**derecha**">Contenido del articulo</p>
+          <header class="centrado">Titulo Articulo</header>
+         <p class="derecha">Contenido del articulo</p>
         <img src="../img/img.png" alt="">
 </article>
 ```
