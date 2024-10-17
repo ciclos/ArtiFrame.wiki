@@ -20,7 +20,8 @@ Tenemos un articulo (cabecera, cuerpo, imagen), lo cual mediante las clases del 
       <img src="../img/img.png" alt="">
 </article>
 ```
-# Clases principales para mover el texto del contenido (centrado, derecha, izquierda)
+Clases principales para mover el texto del contenido (centrado, derecha, izquierda)
+
  ```html
  <article class="img__izquierda">
           <header class="centrado">Titulo Articulo</header>
