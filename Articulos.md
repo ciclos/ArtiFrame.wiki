@@ -16,7 +16,9 @@ Sirve para colocar la imagen a la izquierda y el contenido y el titulo a la dere
 </article>
 ```
 **img_derecha** 
+
 Sirve para colocar la imagen a la derecha y el contenido y el titulo a la izquierda
+
 ```html
 <article class="img__derecha">
     <header>Titulo Articulo</header>
