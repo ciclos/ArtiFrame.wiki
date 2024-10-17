@@ -5,6 +5,7 @@
 Tenemos un articulo (cabecera, cuerpo, imagen), lo cual mediante las clases del articulo podemos mover la imagen a la derecha o a la izquierda
 
 **img_izquierda** 
+
 Sirve para colocar la imagen a la izquierda y el contenido y el titulo a la derecha
 
 ```html
