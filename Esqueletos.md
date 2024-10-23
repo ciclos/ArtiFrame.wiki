@@ -21,4 +21,13 @@ Por defecto se colocara ala izquierda, pero podemos ponerlo a la derecha
 ```html
 <body class="simple simple--navHorizontal simple__aside simple__aside--derecha">
 ```
+
+## Main
+Podremos definir si nuestro main sera por columnas o por filas
+```html
+<body class="simple simple--navHorizontal simple__main--filas">
+```
+```html
+<body class="simple simple--navHorizontal simple__main--columnas">
+```
 ![esqueletos](https://github.com/user-attachments/assets/0ff900a4-8e98-4875-ae27-09e05d761024)
