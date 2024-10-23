@@ -11,4 +11,14 @@ Para nuestra navegación tendremos dos tipos de navegación, horizontal y vertic
 ```html
 <body class="simple simple--navVertical">
 ```
+## ASIDE
+Tendremos que especificar si el aside existirá en nuestra pagina, dado que si tenemos el menú vertical no deberemos tener un aside
+Especificar aside:
+```html
+<body class="simple simple--navHorizontal simple__aside">
+```
+Por defecto se colocara ala izquierda, pero podemos ponerlo a la derecha
+```html
+<body class="simple simple--navHorizontal simple__aside simple__aside--derecha">
+```
 ![esqueletos](https://github.com/user-attachments/assets/0ff900a4-8e98-4875-ae27-09e05d761024)
